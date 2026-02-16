@@ -390,7 +390,7 @@
                 )
 
                 ;; Update results
-                (try! (update-proposal-results proposal-id provider-id weighted-score))
+                (update-proposal-results proposal-id provider-id weighted-score)
 
                 (ok true)
             )
@@ -520,6 +520,6 @@
                 average-score: new-average
             }
         )
-        (ok true)
+        true
     )
 )
